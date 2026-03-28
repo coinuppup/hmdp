@@ -1,0 +1,18 @@
+# 服务器配置
+server:
+  port: "8081"
+
+# 数据库配置
+mysql:
+  host: "127.0.0.1"
+  port: "3306"
+  user: "root"
+  password: "001020"
+  dbname: "hmdp"
+
+# Redis配置
+redis:
+  host: "localhost"
+  port: "6379"
+  password: "001020"
+  db: 0
